@@ -12,7 +12,7 @@ dependencies = [
 
 [project.optional-dependencies]
 codex = [
-  "openai-codex>=0.1.0b2",
+  "openai-codex>=0.144.4",
 ]
 
 [tool.uv]
